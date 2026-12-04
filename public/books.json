@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "genre": "Classics",
+    "description": "Elizabeth Bennet navigates family expectations, first impressions, and an unexpected romance.",
+    "featured": true,
+    "priceCents": 1890,
+    "stock": 8,
+    "color": "rose"
+  },
+  {
+    "id": 2,
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "genre": "Mystery",
+    "description": "Watson recounts twelve cases solved by the consulting detective of Baker Street.",
+    "featured": true,
+    "priceCents": 2190,
+    "stock": 5,
+    "color": "forest"
+  },
+  {
+    "id": 3,
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "genre": "Science Fiction",
+    "description": "An ambitious scientist gives life to a creature and struggles with the consequences.",
+    "featured": true,
+    "priceCents": 1690,
+    "stock": 4,
+    "color": "ink"
+  },
+  {
+    "id": 4,
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "genre": "Classics",
+    "description": "Four sisters come of age and find their own paths during and after the American Civil War.",
+    "featured": false,
+    "priceCents": 1990,
+    "stock": 6,
+    "color": "rose"
+  },
+  {
+    "id": 5,
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "genre": "Science Fiction",
+    "description": "An inventor travels into the distant future and encounters the Eloi and the Morlocks.",
+    "featured": false,
+    "priceCents": 1490,
+    "stock": 3,
+    "color": "ink"
+  },
+  {
+    "id": 6,
+    "title": "The Moonstone",
+    "author": "Wilkie Collins",
+    "genre": "Mystery",
+    "description": "A diamond vanishes after a birthday celebration, and several witnesses tell their side of the story.",
+    "featured": false,
+    "priceCents": 1790,
+    "stock": 0,
+    "color": "forest"
+  }
+]
